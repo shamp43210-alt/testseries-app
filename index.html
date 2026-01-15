@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MAINHOONPUNJAB007</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="home">
+
+<img src="logo.png" class="logo">
+<h1>MAINHOONPUNJAB007</h1>
+  <button onclick="showSubjects()">Start Test</button>
+</div>
+
+<div class="container" id="subjects" style="display:none;">
+  <h2>Select Subject</h2>
+  <button onclick="selectSubject('Punjab GK')">Punjab GK</button>
+  <button onclick="selectSubject('Indian GK')">Indian GK</button>
+  <button onclick="selectSubject('Math')">Math</button>
+  <button onclick="selectSubject('Reasoning')">Reasoning</button>
+  <button onclick="selectSubject('Computer')">Computer</button>
+  <button onclick="selectSubject('Punjabi')">Punjabi</button>
+  <button onclick="selectSubject('English')">English</button>
+</div>
+
+<div class="container" id="test" style="display:none;">
+  <h3 id="timer"></h3>
+  <p class="progress" id="progress"></p>
+  <h2 id="question"></h2>
+
+  <button onclick="checkAnswer(0)" id="opt0"></button>
+  <button onclick="checkAnswer(1)" id="opt1"></button>
+  <button onclick="checkAnswer(2)" id="opt2"></button>
+  <button onclick="checkAnswer(3)" id="opt3"></button>
+
+  <p id="result"></p>
+  <button onclick="nextQuestion()">Next</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
